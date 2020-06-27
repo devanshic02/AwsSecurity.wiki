@@ -32,3 +32,16 @@ Encrypt Amazon RDS as an added layer of security.
 Enable require_ssl parameter in all Redshift clusters to minimize the risk of man-in-the-middle attack.
 Restrict access to RDS instances to decrease the risk of malicious activities such as brute force attacks, SQL injections, or DoS attacks.
 Custom applications security best practices
+
+# AWS WAF (Web Application Firewall) 
+allows you to create custom rules to keep your agile developments secure from common attacks such as SQL injections and XSS.
+
+# Amazon Inspector 
+gives you security evaluations for your applications and looks for vulnerabilities.
+
+# CloudHSM 
+helps you generate encryption keys using managed hardware security modules, or HSMs, stored on your AWS deployments.
+
+# CloudFront
+ is Amazon’s content delivery network. It protects your applications from DDoS attacks and allows you to transfer data securely at high speeds.
+
